@@ -1,0 +1,26 @@
+SMARTCARE HOSPITAL — START HERE
+
+1. Extract this ZIP.
+2. Open the smart_hospital_pro folder in VS Code.
+3. Double-click RUN_HOSPITAL.bat, or open a terminal in this folder and run:
+      python -m pip install -r requirements.txt
+      python app.py
+4. Open http://127.0.0.1:5000 in your browser.
+5. Keep the terminal open while using the application. Stop with Ctrl+C.
+
+ADMIN DEMO LOGIN
+Username: admin
+Password: Admin@123
+
+PATIENT DEMO LOGIN
+Choose “Create an account” on the login page, register with fictional demo details, then sign in.
+
+NEW MYCHART-INSPIRED FEATURES
+- Patient health home and care updates
+- Patient-visible lab orders/results
+- Patient-to-care-team messages
+- Admin inbox with reply workflow
+- Refined responsive clinical UI
+
+SAFETY
+Use fictional or authorized demo data only. The AI assistant is a rule-based educational demonstration, not medical advice or a diagnostic tool. Do not use this prototype for real patient care.
